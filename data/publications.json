@@ -1,0 +1,132 @@
+[
+  {
+    "title": "PoseDefCycleGAN: Identity-Preserving Face Frontalization with Deformable Convolutions and Pose-Aware Supervision",
+    "authors": "<strong>Shakeel Muhammad Ibrahim</strong>, Shujaat Khan, Young-Woong Ko, Jeong-Gun Lee",
+    "type": "accepted",
+    "isFirstAuthor": true,
+    "showOnHomepage": true,
+    "featuredOrder": 1,
+    "venue": "Knowledge-Based Systems",
+    "year": "2026",
+    "thumbnail": "assets/publications/posedefcyclegan/paper-thumb.jpg",
+    "tags": [
+      {
+        "text": "DOI",
+        "link": "https://doi.org/10.1016/j.knosys.2026.115358"
+      }
+    ]
+  },
+  {
+    "title": "Improving Face Presentation Attack Detection Through Deformable Convolution and Transfer Learning",
+    "authors": "<strong>Shakeel Muhammad Ibrahim</strong>, Muhammad Sohail Ibrahim, Shujaat Khan, Young-Woong Ko, Jeong-Gun Lee",
+    "type": "accepted",
+    "isFirstAuthor": true,
+    "showOnHomepage": true,
+    "featuredOrder": 2,
+    "venue": "IEEE Access",
+    "year": "2025",
+    "thumbnail": "assets/publications/deformable-pad/paper-thumb.jpg",
+    "tags": [
+      {
+        "text": "DOI",
+        "link": "https://doi.org/10.1109/ACCESS.2025.3541546"
+      }
+    ]
+  },
+  {
+    "title": "A Study on Heart Segmentation Using Deep Learning Algorithm for MRI Scans",
+    "authors": "<strong>Shakeel Muhammad Ibrahim</strong>, Muhammad Sohail Ibrahim, Muhammad Usman, Imran Naseem, Muhammad Moinuddin",
+    "type": "accepted",
+    "isFirstAuthor": true,
+    "showOnHomepage": true,
+    "featuredOrder": 3,
+    "venue": "13th International Conference on Mathematics, Actuarial Science, Computer Science and Statistics (MACS)",
+    "year": "2019",
+    "tags": [
+      {
+        "text": "DOI",
+        "link": "https://doi.org/10.1109/MACS48846.2019.9024793"
+      },
+      {
+        "text": "arXiv",
+        "link": "https://arxiv.org/abs/1911.09332"
+      }
+    ]
+  },
+  {
+    "title": "DINOFAS: Bonafide-Centric Representation Learning for Face Anti-Spoofing",
+    "authors": "<strong>Shakeel Muhammad Ibrahim</strong>, Muhammad Sohail Ibrahim, Muhammad Shahid Jabbar, Shujaat Khan",
+    "type": "preprint",
+    "isFirstAuthor": true,
+    "showOnHomepage": false,
+    "venue": "Under Review (IEEE TCSVT)",
+    "thumbnail": "assets/publications/dinofas/paper-thumb.jpg",
+    "tags": [
+      {
+        "text": "arXiv",
+        "link": "https://arxiv.org/abs/2611.02756"
+      }
+    ]
+  },
+  {
+    "title": "Spike-InvoPAD: Energy-Aware Spiking Involution-MobileNetV3 for Face Presentation Attack Detection in In-Cabin Driver Authentication",
+    "authors": "<strong>Shakeel Muhammad Ibrahim</strong>, Muhammad Sohail Ibrahim, Muhammad Shahid Jabbar, Shujaat Khan",
+    "type": "preprint",
+    "isFirstAuthor": true,
+    "showOnHomepage": false,
+    "venue": "Under Review (IEEE VTC)",
+    "tags": []
+  },
+  {
+    "title": "Involution-Enhanced Spiking MobileNETv3 for Face Presentation Attack Detection",
+    "authors": "Muhammad Sohail Ibrahim, <strong>Shakeel Muhammad Ibrahim</strong>, Muhammad Shahid Jabbar, Shujaat Khan",
+    "type": "preprint",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "venue": "Under Review (Neural Computing and Applications)",
+    "tags": []
+  },
+  {
+    "title": "CP-JEPA: Context-Predictive Low-Rank Adaptation for Face Presentation Attack Detection",
+    "authors": "Aminu Yusuf, <strong>Shakeel Muhammad Ibrahim</strong>, Muhammad Shahid Jabbar, Shujaat Khan",
+    "type": "preprint",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "venue": "Under Review (IEEE TBIOM)",
+    "thumbnail": "assets/publications/cp-jepa/paper-thumb.jpg",
+    "tags": [
+      {
+        "text": "arXiv",
+        "link": "https://arxiv.org/abs/2611.16534"
+      }
+    ]
+  },
+  {
+    "title": "Learning Transferable Recapture Cues for Face Presentation Attack Detection via Cross-Content Diffusion and Photometric Synthesis",
+    "authors": "<strong>Shakeel Muhammad Ibrahim</strong>, Shujaat Khan",
+    "type": "preprint",
+    "isFirstAuthor": true,
+    "showOnHomepage": false,
+    "venue": "Manuscript in Progress",
+    "tags": []
+  },
+  {
+    "title": "Generalizable Face Anti-Spoofing at the Edge: A Systematic Survey of Domain Robustness, Resource Efficiency, and IoT/Deployment-Aware Evaluation",
+    "authors": "Muhammad Sohail Ibrahim, Taha Hasan Masood, Muhammad Shahid Jabbar, <strong>Shakeel Muhammad Ibrahim</strong>, Shujaat Khan",
+    "type": "preprint",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "venue": "Manuscript in Progress",
+    "tags": []
+  },
+  {
+    "title": "CoDI-PAD: Contrastive Deformable Involution for Generalizable Face Presentation Attack Detection",
+    "authors": "Taha Hasan Masood, <strong>Shakeel Muhammad Ibrahim</strong>, Shujaat Khan, Kejie Huang",
+    "type": "preprint",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "venue": "Under Review (Elsevier Expert Systems with Applications)",
+    "thumbnail": "assets/publications/codi-pad/paper-thumb.jpg",
+    "tags": []
+  }
+]

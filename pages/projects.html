@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('theme');
+          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Shakeel Muhammad Ibrahim</title>
+    <link rel="stylesheet" href="../styles.css?v=12">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <ul class="nav-links" style="display:flex; gap:1.25rem; align-items:center; padding:1rem 1.25rem; max-width:1100px; margin:0 auto;">
+            <li><a href="../index.html" class="nav-item">Home</a></li>
+            <li><a href="#" class="nav-item active">Projects</a></li>
+            <li style="margin-left:auto"><button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button></li>
+        </ul>
+    </nav>
+
+    <div class="content-container">
+        <div class="main-wrapper">
+            <main class="main-content">
+                <section id="projects" class="section">
+                    <h2 class="section-title">Projects</h2>
+
+                    <div class="content-block project-list">
+                        <article class="project-card">
+                            <div class="project-header">
+                                <div class="project-icon"><i class="fas fa-hospital-user"></i></div>
+                                <div>
+                                    <h3 class="project-title">AI-PAM: AI-Powered Patient Monitoring</h3>
+                                    <p class="project-meta">
+                                        <a href="https://geomex.co.kr/" target="_blank" rel="noopener noreferrer" class="link-highlight">Geomexsoft Co. Ltd.</a>
+                                        &middot; 2025 &ndash; Present
+                                        <span class="project-badge"><i class="fas fa-lock"></i> Industry &middot; Proprietary</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <p class="project-summary">
+                                An AI-based patient monitoring system for hospitals and care facilities. Using the cameras already installed in patient rooms,
+                                it watches over patients around the clock to help prevent falls and to alert staff in real time when something goes wrong.
+                            </p>
+
+                            <figure class="project-figure">
+                                <img src="../assets/projects/ai-pam/sample-result.jpeg" alt="AI-PAM sample output: a patient fall detected on the floor of a hospital room while two other patients are recognized as sleeping in bed" loading="lazy">
+                                <figcaption>Sample output: a fall on the floor is flagged while two patients in bed are recognized as sleeping.</figcaption>
+                            </figure>
+
+                            <h4 class="project-subtitle">What it does</h4>
+                            <ul class="project-points">
+                                <li><i class="fas fa-bell"></i> Real-time fall detection with immediate alerts to care staff</li>
+                                <li><i class="fas fa-bed"></i> Fall prevention by recognizing high-risk moments such as getting in or out of bed</li>
+                                <li><i class="fas fa-person-walking"></i> Understanding of everyday activities such as walking, resting, and sleeping</li>
+                                <li><i class="fas fa-map-location-dot"></i> Room-aware context: knows whether a patient is in bed, on the floor, or in the bathroom</li>
+                                <li><i class="fas fa-users"></i> Consistent tracking of multiple people, distinguishing patients from staff and visitors</li>
+                                <li><i class="fas fa-restroom"></i> Bathroom safety alerts when a patient has been away unusually long</li>
+                            </ul>
+
+                            <h4 class="project-subtitle">My role</h4>
+                            <p class="project-summary">
+                                Research and development of the core computer vision models and the end-to-end video monitoring pipeline, from data and training through real-time inference.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Healthcare AI</span>
+                                <span>Fall Detection</span>
+                                <span>Activity Recognition</span>
+                                <span>Multi-Person Tracking</span>
+                                <span>Real-Time Video Analytics</span>
+                            </div>
+
+                            <p class="project-note">
+                                <i class="fas fa-circle-info"></i>
+                                This is a proprietary industry project. Technical details, data, and results are confidential.
+                            </p>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-header">
+                                <div class="project-icon"><i class="fas fa-user-shield"></i></div>
+                                <div>
+                                    <h3 class="project-title">Learning Transferable Recapture Cues for Face Presentation Attack Detection via Cross-Content Diffusion and Photometric Synthesis</h3>
+                                    <p class="project-meta">
+                                        Project with <a href="https://scholar.google.com/citations?user=ih1YHj0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="link-highlight">Shujaat Khan</a> (KFUPM)
+                                        <span class="project-badge"><i class="fas fa-pen-nib"></i> Manuscript in Preparation</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <p class="project-summary">
+                                Face anti-spoofing models often fail on attack types and cameras they never saw during training. Instead of collecting more fake-face attacks,
+                                this work asks whether recapture artifacts (what happens when an image is printed or shown on a screen and photographed again) can be learned
+                                from non-face content and used as synthetic training data.
+                            </p>
+
+                            <h4 class="project-subtitle">Approach</h4>
+                            <ul class="project-points">
+                                <li><i class="fas fa-wand-magic-sparkles"></i> A diffusion model learns recapture effects from pairs of original and recaptured document images</li>
+                                <li><i class="fas fa-sun"></i> A photometric replay model simulates screen tone and reflection effects</li>
+                                <li><i class="fas fa-circle-dot"></i> A one-class detector built on DINOv3 learns a compact prototype of real faces, with the synthetic fakes as negatives</li>
+                                <li><i class="fas fa-ban"></i> No captured face attack images are used to train the detector</li>
+                            </ul>
+
+                            <h4 class="project-subtitle">Early results</h4>
+                            <ul class="project-points">
+                                <li><i class="fas fa-chart-line"></i> 9.15% average HTER and 95.80% AUC across four cross-dataset (leave-one-domain-out) benchmarks</li>
+                                <li><i class="fas fa-layer-group"></i> The two synthesis methods work best together: 8.58% HTER combined vs. 23.14% (diffusion only) and 12.36% (photometric only)</li>
+                                <li><i class="fas fa-flask"></i> Exploratory results; calibrating decision thresholds for real deployment is ongoing work</li>
+                            </ul>
+
+                            <div class="project-tags">
+                                <span>Face Anti-Spoofing</span>
+                                <span>One-Class Learning</span>
+                                <span>Diffusion Models</span>
+                                <span>Synthetic Data</span>
+                                <span>DINOv3</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-header">
+                                <div class="project-icon"><i class="fas fa-x-ray"></i></div>
+                                <div>
+                                    <h3 class="project-title">Accelerated Reconstruction &amp; Segmentation of MRI Scans</h3>
+                                    <p class="project-meta">
+                                        University of Karachi &middot; 2019 &middot; B.S. Capstone
+                                        <span class="project-badge"><i class="fas fa-award"></i> Capstone Excellence Award</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <p class="project-summary">
+                                MRI is non-invasive but slow. Acquiring less data speeds up a scan but degrades the image. This project proposes a deep learning architecture that,
+                                from sub-sampled MR scans, simultaneously reconstructs a high-quality image and produces a semantic segmentation mask, which is useful for
+                                diagnostics and robot-assisted surgery.
+                            </p>
+
+                            <h4 class="project-subtitle">Approach</h4>
+                            <ul class="project-points">
+                                <li><i class="fas fa-wave-square"></i> Sub-sampled training data simulated by Gaussian under-sampling in the frequency domain at 2&times;, 3&times;, and 4&times; acceleration</li>
+                                <li><i class="fas fa-diagram-project"></i> Multi-task network: an initial-guess module jointly estimates the image and the mask from the low-quality input</li>
+                                <li><i class="fas fa-layer-group"></i> Dedicated image and mask refinement modules then sharpen each output</li>
+                            </ul>
+
+                            <div class="project-figure-grid">
+                                <figure class="project-figure">
+                                    <img src="../assets/projects/mri/architecture.jpg" alt="Architecture: an initial guess module estimates image and mask, followed by image and mask refinement modules" loading="lazy">
+                                    <figcaption>Architecture: initial guess module with image and mask refinement modules.</figcaption>
+                                </figure>
+                                <figure class="project-figure">
+                                    <img src="../assets/projects/mri/results.jpg" alt="Reconstruction and segmentation outputs and residuals at 3x and 4x acceleration compared with a conventional U-Net" loading="lazy">
+                                    <figcaption>Outputs and residuals at 3&times; and 4&times; acceleration vs. a conventional U-Net.</figcaption>
+                                </figure>
+                            </div>
+
+                            <h4 class="project-subtitle">Results</h4>
+                            <ul class="project-points">
+                                <li><i class="fas fa-chart-line"></i> Higher reconstruction quality than a conventional U-Net at every acceleration: PSNR 35.46 vs. 32.26 dB (2&times;), 30.39 vs. 24.30 dB (3&times;), 24.59 vs. 21.96 dB (4&times;)</li>
+                                <li><i class="fas fa-bullseye"></i> Better segmentation, with the largest gain at high acceleration: Dice 0.857 vs. 0.848 (2&times;), 0.782 vs. 0.748 (3&times;), 0.753 vs. 0.616 (4&times;)</li>
+                                <li><i class="fas fa-file-lines"></i> Related publication: <a href="https://doi.org/10.1109/MACS48846.2019.9024793" target="_blank" rel="noopener noreferrer" class="link-highlight">A Study on Heart Segmentation Using Deep Learning Algorithm for MRI Scans</a> (IEEE MACS 2019)</li>
+                            </ul>
+
+                            <div class="project-tags">
+                                <span>Medical Imaging</span>
+                                <span>MRI Reconstruction</span>
+                                <span>Semantic Segmentation</span>
+                                <span>Multi-Task Learning</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="view-all-container">
+                        <a href="../index.html" class="view-all-btn"><i class="fas fa-arrow-left"></i> Back to Homepage</a>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="../script.js?v=12"></script>
+</body>
+</html>

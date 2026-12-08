@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-01-15",
+    "content": "Our paper 'PoseDefCycleGAN: Identity-Preserving Face Frontalization with Deformable Convolutions and Pose-Aware Supervision' was published in Knowledge-Based Systems!",
+    "links": [
+      { "text": "Paper", "url": "https://doi.org/10.1016/j.knosys.2026.115358" }
+    ]
+  },
+  {
+    "date": "2025-03-01",
+    "content": "Started a full-time role as Senior AI Researcher at Geomexsoft Co. Ltd., working on occluded face recognition.",
+    "links": []
+  }
+]
